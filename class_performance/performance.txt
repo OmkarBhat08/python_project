@@ -1,0 +1,28 @@
+========== STUDENT PERFORMANCE REPORT ==========
+Total Number of Students: 4
+Overall class average: 82.5
+****** Subject Wise Analysis ******
+Math:
+Min: 70
+Avg: 81.25
+Max: 92
+----------------------
+Physics:
+Min: 68
+Avg: 82.0
+Max: 90
+----------------------
+Chemistry:
+Min: 72
+Avg: 82.5
+Max: 95
+----------------------
+Biology:
+Min: 75
+Avg: 84.25
+Max: 92
+----------------------
+****** TOP 3 Students by Average ******
+['Carol White', 'Alice Johnson', 'Bob Smith']
+****** Students who scored above 90 in any subject  ******
+['Alice Johnson', 'Carol White']
